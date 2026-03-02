@@ -1,0 +1,15 @@
+def largest(a,b,c):
+      if a >= b and a >= c:
+           return 'First number is the largest ' + str(a)
+      elif b >= a and b >= c:
+           return 'Second number is the largest ' + str(b)
+      else: 
+             return 'Third number is the largest ' + str(c)
+             
+num1 = float(input("Enter your First number: "))
+num2 = float(input("Enter your Second number: "))
+num3 = float(input("Enter your Third number: "))
+
+result = largest(num1,num2,num3)
+print(result)
+      
